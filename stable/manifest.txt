@@ -1,0 +1,9 @@
+RSHIELD-UPDATE 1
+channel=stable
+version=1.0.0
+package=https://gmarangio46-dot.github.io/rshield-aggiornamenti/stable/rshield-1.0.0.rsu
+package_size=6291456
+package_sha512=65f78099a43e26bc347f283dc3727f65a488bda5633887c6fc52d7d9b03fff6af04fce537af52930b20db247f7987dacd4e438cab720c95cc7fcc02d99421505
+type=esp-image
+notes=Versione iniziale
+signature=6d3cc6cc020d862ff0602fdd7c798f217808ad70521f586f4bce176195b273d4d57e04a44c23845122f4614cca4f3e64995d168a247b673b38e2a0165273d302
