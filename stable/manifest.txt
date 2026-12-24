@@ -1,9 +1,9 @@
 RSHIELD-UPDATE 1
 channel=stable
-version=1.3.0
-package=https://gmarangio46-dot.github.io/rshield-aggiornamenti/stable/rshield-1.3.0.rsu
+version=1.4.0
+package=https://gmarangio46-dot.github.io/rshield-aggiornamenti/stable/rshield-1.4.0.rsu
 package_size=10485760
-package_sha512=f952d170429a8621c5c3af8e8c0912cfb47913e0f228ee284814f3a368c935dc51abc6fecebd3f75e7f64ff81d625b8c8dccf30ecec12fd9d6cd0ab792cc91f0
+package_sha512=c9f9be2f7fb9665d7ed29b49ba81648abf91267ea4ce4d8fccd2c779b2588c429adae83232ada6971c4469fddab51c5c2785ef03e23b7e87eade49f4e69d070b
 type=esp-image
-notes=Torna indietro: ogni documento com'era ore o giorni prima, anche se cancellato, senza disc
-signature=287265eea11376151c25fdc2ffe9bd1815382bdd85139ab2a3b320a44abc19504cdb81c89400a1e52bbd5e72a88e04f7715a2d5a66a9a0bf8237170b53621809
+notes=Programmi scaricati da Internet: scegli tu dove installarli (.exe e .zip); browser che si 
+signature=5bc4c2171e523a091a8feff7eda10e9af05f62f5d3e5f886a3e1dd8e7b07bcbf65431ae60564ff5c802ef872f37fed2345fa7687042b471994e5e67170e2f90a
