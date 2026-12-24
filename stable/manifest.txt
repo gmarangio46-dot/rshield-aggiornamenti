@@ -1,9 +1,9 @@
 RSHIELD-UPDATE 1
 channel=stable
-version=1.0.1
-package=https://gmarangio46-dot.github.io/rshield-aggiornamenti/stable/rshield-1.0.1.rsu
+version=1.0.2
+package=https://gmarangio46-dot.github.io/rshield-aggiornamenti/stable/rshield-1.0.2.rsu
 package_size=10485760
-package_sha512=f1671a495905ac7d37f09d98945620b0eb1542b646db0986e41c2a38abe4241900cb60279dae5bd38f0fee401c9b9815fbcc570167f560d22dad5bb1cbf01150
+package_sha512=c7b0df252d12dda8471eaa3e014c838dcf714425b6786a6e5325dda64666bf6fa291c68363b39bb4de8544f426a66ac68b6ca17f149c292176fdabb0761acc43
 type=esp-image
-notes=Installa Brave dal desktop, aggiornamento con un clic, installazione e chiavette corrette
-signature=71e3226a89bcdd62abf05ad1f28bcf57b4325b34b73479b21d76a6c4d7805990feb2e36ae743798be9b337c6ffe1b6be064a4abafd3b5e1e57c3f69eccf1ae0d
+notes=Arresta e Riavvia dal menu Start, desktop piu veloce e piu bello, aggiornamento con un sol
+signature=4d2f9a65ef916ba87c06fa6e82345479c9aaba002f572e11e0c284b32cef8a1ac4529cb209e9cd79a40333847937d366d14cfa978dfaa7cd3186f794931c7b07
