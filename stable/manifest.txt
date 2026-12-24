@@ -1,9 +1,9 @@
 RSHIELD-UPDATE 1
 channel=stable
-version=1.0.2
-package=https://gmarangio46-dot.github.io/rshield-aggiornamenti/stable/rshield-1.0.2.rsu
+version=1.0.3
+package=https://gmarangio46-dot.github.io/rshield-aggiornamenti/stable/rshield-1.0.3.rsu
 package_size=10485760
-package_sha512=c7b0df252d12dda8471eaa3e014c838dcf714425b6786a6e5325dda64666bf6fa291c68363b39bb4de8544f426a66ac68b6ca17f149c292176fdabb0761acc43
+package_sha512=455d4d2c0fb719e0bd48ab02d5fe282e41838286f272d4dae037a0b034d33ec69be0708ae815d85c91d943555cc3e1cb4b0daa54605b3fd2d93dc4bd3b759254
 type=esp-image
-notes=Arresta e Riavvia dal menu Start, desktop piu veloce e piu bello, aggiornamento con un sol
-signature=4d2f9a65ef916ba87c06fa6e82345479c9aaba002f572e11e0c284b32cef8a1ac4529cb209e9cd79a40333847937d366d14cfa978dfaa7cd3186f794931c7b07
+notes=Corretto il blocco del PC con Brave aperto; meno scatti: il disco viene salvato meno spess
+signature=239b163953bd0f0b9f6a39fb3125800dd9e0b2afa8b8c0a1d039d549a96ef01a5ee6c0c68d0b3b93841e9b4688bcdf113f2aba038b020c8008319a80c846ff0b
