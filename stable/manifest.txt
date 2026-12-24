@@ -1,9 +1,9 @@
 RSHIELD-UPDATE 1
 channel=stable
-version=1.1.0
-package=https://gmarangio46-dot.github.io/rshield-aggiornamenti/stable/rshield-1.1.0.rsu
+version=1.2.0
+package=https://gmarangio46-dot.github.io/rshield-aggiornamenti/stable/rshield-1.2.0.rsu
 package_size=10485760
-package_sha512=6ac8c32231d5236294eb7d2452ec3a16a9cb10713d40f6762885f5e1376bb7b7832167cd29db94df36e9416b543805f18357a052fa7d0956f6bdf6463319b5fd
+package_sha512=806a2945700eef4d2326d95a342a399dcbca35ed28dc26ad7d8cfd39b740dbadf574dd69120353468894fb30ac6d475d2608cb1af9885bbf60941c61cca182af
 type=esp-image
-notes=Data e ora, driver automatici, programma Foto, schermate con Stamp
-signature=6adedae52e203d880397e6b8e411421f1f6acc2b850444b254a6a86fd01f06933e89a7c5da2830fc902cd39b753572eb12794ae525966c261e5843fa03852707
+notes=I file hanno data e ora: colonne Ultima modifica e Dimensione in Esplora file, ordinamento
+signature=0a57690fa635122d689f04d07a5e40b551b33cb34ba6a0b778e43e6f897d71df0a5a84c8c65c77fe62c27b59fd0169bad9d10f04577615ad18c3414441dfd604
