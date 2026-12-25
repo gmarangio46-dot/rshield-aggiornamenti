@@ -1,9 +1,9 @@
 RSHIELD-UPDATE 1
 channel=stable
-version=1.4.0
-package=https://gmarangio46-dot.github.io/rshield-aggiornamenti/stable/rshield-1.4.0.rsu
+version=1.5.0
+package=https://gmarangio46-dot.github.io/rshield-aggiornamenti/stable/rshield-1.5.0.rsu
 package_size=10485760
-package_sha512=c9f9be2f7fb9665d7ed29b49ba81648abf91267ea4ce4d8fccd2c779b2588c429adae83232ada6971c4469fddab51c5c2785ef03e23b7e87eade49f4e69d070b
+package_sha512=819d1412c05f1bbb4a958aa688803ad3b49a5e9ba766c43c810356496c2a9fc00ba8b2522f9163c75e5288bb8b867b4d080dc2838e40e17cbdaf18d31dadc5e3
 type=esp-image
-notes=Programmi scaricati da Internet: scegli tu dove installarli (.exe e .zip); browser che si 
-signature=5bc4c2171e523a091a8feff7eda10e9af05f62f5d3e5f886a3e1dd8e7b07bcbf65431ae60564ff5c802ef872f37fed2345fa7687042b471994e5e67170e2f90a
+notes=Brave: tornano le lettere nelle pagine, meno chiusure; molti programmi a 32 bit
+signature=b7def983ef276f332a652b71813e45b7b0c35add43a5f8dc4d11826b72355bcd4d430a458f05be1d79604855eca926ddd089ad2276c69cf7c3e0bcfc8f836d0a
