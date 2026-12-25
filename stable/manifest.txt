@@ -1,9 +1,9 @@
 RSHIELD-UPDATE 1
 channel=stable
-version=1.5.1
-package=https://gmarangio46-dot.github.io/rshield-aggiornamenti/stable/rshield-1.5.1.rsu
+version=1.5.2
+package=https://gmarangio46-dot.github.io/rshield-aggiornamenti/stable/rshield-1.5.2.rsu
 package_size=10485760
-package_sha512=f36971d0183bd9dcd84c88764dd32dd8768547ed8af0045f7113fc2531eb0b552dfe38f2cde946f89e76dd21e54732e3bc3f96dc2faba9723204178cdb2b1cd5
+package_sha512=3fffd4fd0e12b48afabec052fc84c7b9f3152c19db2fb0ae9dd92a8026f2b397eecef373b86c656d47cf4555936e867e034f497a7fa10776188328720929a12d
 type=esp-image
-notes=Brave: corretto il blocco che non lo faceva aprire.
-signature=070515e19938e075bd213594c7ae4ec9343de5e4d9fd4fb1523a336057fe850f6a7d5f548498950712c93dadd881f85b6a5f9321c8475486b3ca9052b7104304
+notes=Se un programma si chiude da solo, un riquadro dice il motivo.
+signature=5503f2a3d5757aea70af8711e2bab93812c5d3790692ec6943b5b246c9bc74c6e6c9ee912b8877d05ab3ffd4562988bcb248feb7af4c6687f48f2006f0d66f0e
